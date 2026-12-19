@@ -11,3 +11,10 @@ jobs:
     steps:
       - name: Say hello
         run: echo "Hello from GitHub Actions!"
+
+      - name: Checkout repo
+        uses: actions/checkout@v7.0.1
+
+      - name: List repo file background
+        run: ls -la
+        
