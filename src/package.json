@@ -1,0 +1,7 @@
+{
+  "name": "action-practice",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "bash test.sh"
+  }
+}
