@@ -1,8 +1,8 @@
 #!/bin/bash
 
-result=$(node -e "console.log(require('./add')(2, 3))")
+result=$(node -e "console.log(require('./add')(5, 1))")
 
-if [ "$result" -eq 5 ]; then
+if [ "$result" -eq 6 ]; then
   echo "التيست نجح ✅"
 else
   echo "التيست فشل ❌"
